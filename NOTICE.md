@@ -39,6 +39,8 @@ FlowOS 不是一个「全部代码都在这里」的仓库。这份文件把边�
 
 ## 4. 第三方依赖与素材
 
+各项依赖的具体许可证清单与义务说明，见 [docs/LICENSE-GUIDE.md](docs/LICENSE-GUIDE.md)。
+
 - 技能包内容为原创撰写；部分技能包在方法论层面参考了公开的 agent-skills 实践，出处在各自 `SKILL.md` 的 `metadata.upstream_reference` 字段标注，未复制其代码或受版权保护的文本。
 - `docs/assets/screens/` 下的截图取自 v0.4.1 桌面版真实运行界面，未做视觉修饰，不含真实用户数据。
 - 仓库内不含任何第三方商标素材。「华为云」「CodeArts」「RDS」等名称归其各自权利人所有，本项目与其无隶属或背书关系。

@@ -35,9 +35,17 @@
 | Connect Hub | 模型：端点、密钥、模型名 | 想接自己的模型 |
 | Settings | 系统：主题、语言、数据目录、备份 | 想改设置 |
 
+![Dashboard 概览：一句话输入框，23 个技能、15 份成果一屏可见](assets/screens/01-dashboard.webp)
+
+<sub>实机截图 01 Dashboard 概览 · v0.4.1 · 1920×1080</sub>
+
 ---
 
 ## 3. 创建第一个技能
+
+![Skill Factory 三种创建模式：灵感造流 / 知行转流 / 逆向造流](assets/screens/02-skill-factory.webp)
+
+<sub>实机截图 02 Skill Factory · 三种创建模式</sub>
 
 ### 模式 A：一句话生成
 
@@ -70,6 +78,10 @@ Skill Factory → 自然语言 → 输入：
 ---
 
 ## 4. 编排工作流
+
+![Flow Studio 画布与节点配置：节点拖拽连线，右侧配执行指令与人工审批](assets/screens/03-flow-studio.webp)
+
+<sub>实机截图 03 Flow Studio · 5 节点 4 连线，右侧为节点配置</sub>
 
 Flow Studio 是一块无限画布。
 
@@ -106,6 +118,10 @@ input ──> ai(分类) ──> condition
 
 ## 5. 运行与审批
 
+![Run Center 日志与进度：每步耗时、状态与归档结论](assets/screens/04-run-center.webp)
+
+<sub>实机截图 04 Run Center · EXECUTION DETAIL 全部 6 步</sub>
+
 Run Center 里点「运行」，可以：
 
 - 看每个节点的状态（等待 / 运行中 / 成功 / 失败 / 跳过）
@@ -124,6 +140,10 @@ Run Center 里点「运行」，可以：
 
 ## 6. 成果物
 
+![Artifact Vault 成果：15 份成果卡，支持筛选与多格式导出](assets/screens/06-artifact-vault.webp)
+
+<sub>实机截图 06 Artifact Vault · 15 份成果、筛选栏与导出</sub>
+
 跑完的产出进 Artifact Vault，是 Markdown，可以：
 
 - 直接预览
@@ -137,6 +157,10 @@ Run Center 里点「运行」，可以：
 
 ## 7. 版本
 
+![Skill Vault 版本历史：技能网格 + 工作流结构与版本记录，可回滚](assets/screens/05-skill-vault.webp)
+
+<sub>实机截图 05 Skill Vault · 右侧 SKILL DETAIL 含版本历史与回滚</sub>
+
 Skill Vault 里每次保存都会留快照。你可以：
 
 - 看历史版本差异
@@ -149,6 +173,10 @@ Skill Vault 里每次保存都会留快照。你可以：
 
 ## 8. 让它变好
 
+![Evolution Lab 优化建议：反馈表单、待审核的进化提案与最近反馈](assets/screens/07-evolution-lab.webp)
+
+<sub>实机截图 07 Evolution Lab · 反馈 → 提案 → 采纳</sub>
+
 Evolution Lab 记录你对每次输出的评价（好用 / 一般 / 不行 + 一句原因）。
 
 积累十几条之后，它会给出改进建议：哪个节点该加约束、哪段提示该更具体、哪个分支从来没走到过。
@@ -158,6 +186,10 @@ Evolution Lab 记录你对每次输出的评价（好用 / 一般 / 不行 + 一
 ---
 
 ## 9. 接自己的模型
+
+![Connect Hub 模型配置：API Base、模型 ID、已脱敏的 Key，以及 4 个应用连接器](assets/screens/08-connect-hub.webp)
+
+<sub>实机截图 08 Connect Hub · 密钥字段在界面中已脱敏</sub>
 
 Connect Hub → 新增端点：
 
@@ -184,3 +216,7 @@ Connect Hub → 新增端点：
 ---
 
 还有问题？看 [FAQ.md](FAQ.md)，或去 [Discussions](../../../discussions) 问。
+
+---
+
+> 全部 8 张截图取自 v0.4.1 桌面版真实运行界面（1920×1080，深色主题），仅在图片下方加了标题带，未做视觉修饰。全分辨率 PNG 原图见 [Release v0.4.1](https://github.com/kong50/FlowOS/releases/tag/v0.4.1) 的 `FlowOS-screens-2560.zip` 附件。

@@ -293,6 +293,8 @@ env:
 
 - [ ] 作品信息收集表（Word，按模板 1 填写）
 - [ ] 作品介绍 PPT（背景 / 创新 / 架构 / Demo / 指标 / 华为云使用）
+- [x] 依赖环境说明（[DEPENDENCIES.md](DEPENDENCIES.md)：桌面 / 容器 / 技能包三套依赖 + 版本锁定 + 云服务规格）
+- [x] 开源许可证说明（[LICENSE-GUIDE.md](LICENSE-GUIDE.md)：MIT 中文释义、开源边界、第三方依赖许可证表）
 - [x] 8 张界面截图（`docs/assets/screens/*.webp` 供 README；2560×1640 PNG 原图在 Release v0.4.1 附件 `FlowOS-screens-2560.zip`）
 - [x] 演示视频（5 分 28 秒实机录屏，[assets/demo/flowos-demo.mp4](assets/demo/flowos-demo.mp4)，封面 `assets/demo/flowos-demo-poster.jpg`；GitHub 不内联预览，点 View raw 下载）
 - [ ] 仓库公开可访问 + README 能跑通

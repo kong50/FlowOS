@@ -12,6 +12,11 @@
 - `deploy/huawei/`：RDS 初始化 SQL、Dockerfile、CCE 部署清单、SWR 构建脚本、环境变量模板
 - `scripts/huawei_env_check.py`：部署前配置自检（不联网、不打印密钥）
 - `download/`：免安装可执行文件与 SHA256 校验值
+- `docs/DEPENDENCIES.md`：三套形态的依赖矩阵（桌面 / 云上容器 / 技能包），锁定版本、华为云服务规格，明确「本仓库不需要 Node / Rust / huawei SDK」
+- `docs/LICENSE-GUIDE.md`：开源许可证说明（MIT 中文释义、可做与不可做、开源边界、15 项第三方依赖许可证明细、商标与贡献授权）
+- `docs/USER_GUIDE.md`：8 个界面小节各插入 1 张实机截图，补全分辨率与获取方式
+- `docs/ARCHITECTURE.md`：新增「模块清单与开源边界」，按界面层 / 引擎层 / 生态层三张表标出开源状态
+- README 新增「📚 文档导航」：赛规五份材料（源代码说明 / 依赖环境 / 部署指导 / 使用文档 / 许可证说明）逐项对上文件
 - `docs/assets/screens/`：8 张 1920×1080 真实界面截图（Dashboard 概览、Skill Factory 三种创建模式、Flow Studio 画布与节点配置、Run Center 日志与进度、Skill Vault 版本历史、Artifact Vault 成果、Evolution Lab 优化建议、Connect Hub 模型配置），WebP 进 README，2560×1640 PNG 原图打包为 Release 附件
 - `docs/huawei/codearts-log.md`：CodeArts 使用记录模板与证据清单
 

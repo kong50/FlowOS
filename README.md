@@ -145,6 +145,22 @@ FlowOS 换了个思路：**把你做过一次的成功交付，沉淀成一个 S
 
 ---
 
+## 📚 文档导航
+
+参赛要求交五份材料，这里直接对上号，不用在目录里翻：
+
+| 材料 | 看这里 | 有什么 |
+|---|---|---|
+| 项目源代码说明 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) + [NOTICE.md](NOTICE.md) | 架构、执行边界、模块清单与开源/闭源划分 |
+| 依赖环境 | [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) | 桌面版 / 云上容器 / 技能包三套依赖，含锁定版本与华为云服务规格 |
+| 部署指导 | [docs/HUAWEI_CLOUD.md](docs/HUAWEI_CLOUD.md) + [`deploy/huawei/`](deploy/huawei/) | CodeArts、RDS、DCS、SWR、CCE、OBS 的逐步命令与清单 |
+| 使用文档 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) + [docs/INSTALL.md](docs/INSTALL.md) | 8 个界面逐个讲（含实机截图）、安装与排错 |
+| 开源许可证说明 | [docs/LICENSE-GUIDE.md](docs/LICENSE-GUIDE.md) | MIT 中文释义、可做/不可做、第三方依赖许可证明细 |
+
+其他：[技能规范](docs/SKILL_SPEC.md) · [常见问题](docs/FAQ.md) · [设计规范](docs/DESIGN_SYSTEM.md) · [参赛作品说明](docs/COMPETITION.md)
+
+---
+
 ## 🚀 30 秒上手
 
 ### 方式一：直接运行（推荐，免安装）
@@ -286,11 +302,11 @@ FlowOS/
 
 | 赛规要求 | 本仓库对应 | 状态 |
 |---|---|---|
-| 项目源代码 | `skills/`、`deploy/`、`scripts/`、`docs/` | ✅ |
-| 依赖环境 | [docs/INSTALL.md](docs/INSTALL.md)、`deploy/huawei/` | ✅ |
-| 部署指导 | [docs/HUAWEI_CLOUD.md](docs/HUAWEI_CLOUD.md) | ✅ |
-| 使用文档 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) | ✅ |
-| 开源许可证说明 | [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md) | ✅ |
+| 项目源代码 | `skills/`、`deploy/`、`scripts/`、`docs/`；架构与边界见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | ✅ |
+| 依赖环境 | [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md)（锁定版本矩阵）、`deploy/huawei/` | ✅ |
+| 部署指导 | [docs/HUAWEI_CLOUD.md](docs/HUAWEI_CLOUD.md)、[`deploy/huawei/`](deploy/huawei/) | ✅ |
+| 使用文档 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md)（含 8 张实机截图）、[docs/INSTALL.md](docs/INSTALL.md) | ✅ |
+| 开源许可证说明 | [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md)、[docs/LICENSE-GUIDE.md](docs/LICENSE-GUIDE.md)（中文释义 + 第三方依赖明细） | ✅ |
 | Demo 截图 | `docs/assets/screens/`（8 张真实界面，全分辨率 PNG 见 [Release v0.4.1](https://github.com/kong50/FlowOS/releases/tag/v0.4.1) 附件 `FlowOS-screens-2560.zip`） | ✅ |
 | 演示视频 | [docs/assets/demo/flowos-demo.mp4](docs/assets/demo/flowos-demo.mp4)（5 分 28 秒实机录屏，封面 [poster](docs/assets/demo/flowos-demo-poster.jpg)） | ✅ |
 | 作品信息收集表 / PPT | 文案素材见 [docs/COMPETITION.md](docs/COMPETITION.md) | ⏳ 待排版 |

@@ -1,5 +1,7 @@
 # 安装与排错
 
+> 只想确认「我这台机器够不够、要不要装 Python / Node」→ [DEPENDENCIES.md](DEPENDENCIES.md) 有完整依赖矩阵。这里只讲怎么装、怎么排错。
+
 ## 一、桌面版（推荐）
 
 ### 系统要求
