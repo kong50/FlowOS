@@ -38,7 +38,7 @@
 
 ### 补截图的具体做法
 
-打开应用 → 依次截 4 张（Dashboard、Flow Studio、Run Center 审批、Artifact 成果）→ 存为 `docs/assets/screenshot-1..4.png` → 用表格并排放在 README「功能」一节。
+打开应用 → 依次截 8 张（Dashboard、Skill Factory、Flow Studio、Run Center、Skill Vault、Artifact Vault、Evolution Lab、Connect Hub）→ WebP 存为 `docs/assets/screens/0N-*.webp`（1920 宽），按 2 列 4 行表格放进 README「📸 产品界面」。
 
 要求：**1920×1080、深色主题、假数据但看起来像真业务**（不要 `test test test`）、窗口不要带桌面壁纸。
 

@@ -33,7 +33,7 @@ git push -u origin main
 | 规范、架构、安装、参赛材料 | 仓库 `docs/` | 全部 Markdown，GitHub 直接渲染 |
 | 华为云部署清单 | 仓库 `deploy/huawei/` | 可运行的 YAML / SQL / Dockerfile，不是占位 |
 | 桌面版 exe | **Release 附件**（唯一的正式位置） | 46 MB 走 git 会让 clone 变慢；Release 有下载量统计，是「有人在用」的证据 |
-| 产品截图 | 仓库 `docs/assets/screens/` | PNG 原图进 PPT，WebP 进 README |
+| 产品截图 | 仓库 `docs/assets/screens/`（WebP）+ Release 附件 `FlowOS-screens-2560.zip`（PNG 原图） | WebP 进 README（8 张，共 537 KB），PNG 原图进 PPT |
 | 社交预览图 | 上传到 Settings → Social preview | 文件放 `docs/assets/social-preview.png` |
 | 演示视频 | Release 附件或 B 站/华为云空间外链 | 别塞进 Git，几十兆的视频会把 clone 拖死 |
 | 工作流引擎源码 | ❌ 不进仓库 | 边界写死在 [NOTICE.md](../NOTICE.md) |

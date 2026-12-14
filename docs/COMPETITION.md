@@ -16,7 +16,7 @@
 | 必选资源 | 华为云 CodeArts 代码智能体 |
 | 云上资源 | RDS for MySQL、DCS for Redis、SWR、CCE、OBS |
 | 开源地址 | GitHub：本仓库 / Gitee：镜像仓库 |
-| 演示材料 | 4 张真实界面截图（`docs/assets/screens/`）+ 演示脚本（本文第六节） |
+| 演示材料 | 8 张真实界面截图（`docs/assets/screens/`）+ 演示视频 + 演示脚本（本文第六节） |
 
 ---
 
@@ -293,7 +293,7 @@ env:
 
 - [ ] 作品信息收集表（Word，按模板 1 填写）
 - [ ] 作品介绍 PPT（背景 / 创新 / 架构 / Demo / 指标 / 华为云使用）
-- [ ] 4 张界面截图（`docs/assets/screens/*.png`，1920×1080 原图）
+- [x] 8 张界面截图（`docs/assets/screens/*.webp` 供 README；2560×1640 PNG 原图在 Release v0.4.1 附件 `FlowOS-screens-2560.zip`）
 - [x] 演示视频（5 分 28 秒实机录屏，[assets/demo/flowos-demo.mp4](assets/demo/flowos-demo.mp4)，封面 `assets/demo/flowos-demo-poster.jpg`；GitHub 不内联预览，点 View raw 下载）
 - [ ] 仓库公开可访问 + README 能跑通
 - [ ] `docs/huawei/codearts-log.md` 填好真实对话记录

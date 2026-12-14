@@ -56,24 +56,40 @@ FlowOS 换了个思路：**把你做过一次的成功交付，沉淀成一个 S
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/screens/01-dashboard.webp" alt="工作台"></td>
-    <td width="50%"><img src="docs/assets/screens/02-skill-vault.webp" alt="技能资产库"></td>
+    <td width="50%"><img src="docs/assets/screens/01-dashboard.webp" alt="Dashboard 概览"></td>
+    <td width="50%"><img src="docs/assets/screens/02-skill-factory.webp" alt="Skill Factory 三种创建模式"></td>
   </tr>
   <tr>
-    <td align="center"><sub><b>工作台</b>：一句话发起任务，23 个技能、15 份成果一屏可见</sub></td>
-    <td align="center"><sub><b>技能资产库</b>：按领域分类，每个技能带版本与节点数</sub></td>
+    <td align="center"><sub><b>01 Dashboard 概览</b>：一句话输入框，23 个技能、15 份成果一屏可见</sub></td>
+    <td align="center"><sub><b>02 Skill Factory 三种创建模式</b>：灵感造流 / 知行转流 / 逆向造流</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screens/03-artifact-vault.webp" alt="成果库"></td>
-    <td><img src="docs/assets/screens/04-run-center.webp" alt="执行中心"></td>
+    <td><img src="docs/assets/screens/03-flow-studio.webp" alt="Flow Studio 画布与节点配置"></td>
+    <td><img src="docs/assets/screens/04-run-center.webp" alt="Run Center 日志与进度"></td>
   </tr>
   <tr>
-    <td align="center"><sub><b>成果库</b>：每次执行沉淀为可下载、可检索的交付物</sub></td>
-    <td align="center"><sub><b>执行中心</b>：运行状态、进度、人工审批统一可见</sub></td>
+    <td align="center"><sub><b>03 Flow Studio 画布与节点配置</b>：节点拖拽连线，右侧配执行指令与人工审批</sub></td>
+    <td align="center"><sub><b>04 Run Center 日志与进度</b>：每步耗时、状态与归档结论全部可查</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/screens/05-skill-vault.webp" alt="Skill Vault 版本历史"></td>
+    <td><img src="docs/assets/screens/06-artifact-vault.webp" alt="Artifact Vault 成果"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>05 Skill Vault 版本历史</b>：工作流结构 + 版本记录，可回滚到任一版</sub></td>
+    <td align="center"><sub><b>06 Artifact Vault 成果</b>：15 份成果卡，支持筛选与多格式导出</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/screens/07-evolution-lab.webp" alt="Evolution Lab 优化建议"></td>
+    <td><img src="docs/assets/screens/08-connect-hub.webp" alt="Connect Hub 模型配置"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>07 Evolution Lab 优化建议</b>：反馈 → 提案 → 采纳，技能靠使用自我进化</sub></td>
+    <td align="center"><sub><b>08 Connect Hub 模型配置</b>：API Base / 模型 ID / 密钥（已脱敏）+ 应用连接器</sub></td>
   </tr>
 </table>
 
-> 截图取自 v0.4.1 桌面版真实运行界面（1920×1080，深色 Obsidian 主题），未做视觉修饰。
+> 8 张截图均取自 v0.4.1 桌面版真实运行界面（1920×1080，深色 Obsidian 主题），未做视觉修饰，仅在图片下方加了标题带。全分辨率 PNG 原图（2560×1640）打包在 [Release v0.4.1](https://github.com/kong50/FlowOS/releases/tag/v0.4.1) 的 `FlowOS-screens-2560.zip` 附件里，可直接用于 PPT 与作品提交材料。
 
 ### 🎬 演示视频
 
@@ -275,7 +291,7 @@ FlowOS/
 | 部署指导 | [docs/HUAWEI_CLOUD.md](docs/HUAWEI_CLOUD.md) | ✅ |
 | 使用文档 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) | ✅ |
 | 开源许可证说明 | [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md) | ✅ |
-| Demo 截图 | `docs/assets/screens/`（4 张真实界面） | ✅ |
+| Demo 截图 | `docs/assets/screens/`（8 张真实界面，全分辨率 PNG 见 [Release v0.4.1](https://github.com/kong50/FlowOS/releases/tag/v0.4.1) 附件 `FlowOS-screens-2560.zip`） | ✅ |
 | 演示视频 | [docs/assets/demo/flowos-demo.mp4](docs/assets/demo/flowos-demo.mp4)（5 分 28 秒实机录屏，封面 [poster](docs/assets/demo/flowos-demo-poster.jpg)） | ✅ |
 | 作品信息收集表 / PPT | 文案素材见 [docs/COMPETITION.md](docs/COMPETITION.md) | ⏳ 待排版 |
 

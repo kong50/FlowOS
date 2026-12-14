@@ -12,13 +12,14 @@
 - `deploy/huawei/`：RDS 初始化 SQL、Dockerfile、CCE 部署清单、SWR 构建脚本、环境变量模板
 - `scripts/huawei_env_check.py`：部署前配置自检（不联网、不打印密钥）
 - `download/`：免安装可执行文件与 SHA256 校验值
-- `docs/assets/screens/`：4 张 1920×1080 真实界面截图（工作台、技能库、成果库、执行中心）
+- `docs/assets/screens/`：8 张 1920×1080 真实界面截图（Dashboard 概览、Skill Factory 三种创建模式、Flow Studio 画布与节点配置、Run Center 日志与进度、Skill Vault 版本历史、Artifact Vault 成果、Evolution Lab 优化建议、Connect Hub 模型配置），WebP 进 README，2560×1640 PNG 原图打包为 Release 附件
 - `docs/huawei/codearts-log.md`：CodeArts 使用记录模板与证据清单
 
 ### 变更
 - README 重写为参赛版本：评审维度对应表、华为云资源使用表、参赛材料清单
 - 开源范围明确区分「生态层（MIT）」与「引擎（闭源，按组委会要求开放评审权限）」
 - 技能包补齐 `metadata.author`；`citation-factcheck`、`knowledge-vault` 补写输入契约
+- README / README_EN 截图区由 4 张换成 8 张带标题带的实机截图，覆盖 Dashboard、Skill Factory、Flow Studio、Run Center、Skill Vault、Artifact Vault、Evolution Lab、Connect Hub
 
 ### 修复
 - 仓库行尾统一为 LF（`.gitattributes`），避免 Windows 下 CI 差异

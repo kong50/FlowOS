@@ -24,12 +24,16 @@ A Skill is a readable spec for the model, a DAG for the engine, and a version hi
 
 | | |
 |---|---|
-| ![Workspace](docs/assets/screens/01-dashboard.webp) | ![Skill vault](docs/assets/screens/02-skill-vault.webp) |
-| **Workspace** — one sentence to start, 23 skills and 15 artifacts in view | **Skill vault** — categorized, versioned, node counts visible |
-| ![Artifact vault](docs/assets/screens/03-artifact-vault.webp) | ![Run center](docs/assets/screens/04-run-center.webp) |
-| **Artifact vault** — every run becomes a downloadable deliverable | **Run center** — status, progress and human approval in one place |
+| ![Dashboard](docs/assets/screens/01-dashboard.webp) | ![Skill Factory](docs/assets/screens/02-skill-factory.webp) |
+| **Dashboard** — one sentence to start, 23 skills and 15 artifacts in view | **Skill Factory** — three creation modes: describe, learn from materials, reverse-engineer |
+| ![Flow Studio](docs/assets/screens/03-flow-studio.webp) | ![Run Center](docs/assets/screens/04-run-center.webp) |
+| **Flow Studio** — drag-and-connect canvas with per-node instructions and approvals | **Run Center** — every step's timing, status and final summary on record |
+| ![Skill Vault](docs/assets/screens/05-skill-vault.webp) | ![Artifact Vault](docs/assets/screens/06-artifact-vault.webp) |
+| **Skill Vault** — workflow structure plus version history, roll back to any release | **Artifact Vault** — 15 artifacts, filterable, exportable in multiple formats |
+| ![Evolution Lab](docs/assets/screens/07-evolution-lab.webp) | ![Connect Hub](docs/assets/screens/08-connect-hub.webp) |
+| **Evolution Lab** — feedback becomes a proposal, accepted proposals evolve the skill | **Connect Hub** — API base, model ID, masked key, plus app connectors |
 
-Captured from the real v0.4.1 desktop build at 1920×1080, dark theme, no retouching.
+All 8 screenshots are captured from the real v0.4.1 desktop build at 1920×1080, dark theme, no retouching (a title band is added below each shot). Full-resolution 2560×1640 PNGs are attached to [Release v0.4.1](https://github.com/kong50/FlowOS/releases/tag/v0.4.1) as `FlowOS-screens-2560.zip`.
 
 ## What is in this repo
 
