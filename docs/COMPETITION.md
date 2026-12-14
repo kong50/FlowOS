@@ -294,7 +294,7 @@ env:
 - [ ] 作品信息收集表（Word，按模板 1 填写）
 - [ ] 作品介绍 PPT（背景 / 创新 / 架构 / Demo / 指标 / 华为云使用）
 - [ ] 4 张界面截图（`docs/assets/screens/*.png`，1920×1080 原图）
-- [x] 演示视频（5 分 28 秒实机录屏，[assets/demo/flowos-demo.mp4](assets/demo/flowos-demo.mp4)，封面 `assets/demo/flowos-demo-poster.jpg`）
+- [x] 演示视频（5 分 28 秒实机录屏，[assets/demo/flowos-demo.mp4](assets/demo/flowos-demo.mp4)，封面 `assets/demo/flowos-demo-poster.jpg`；GitHub 不内联预览，点 View raw 下载）
 - [ ] 仓库公开可访问 + README 能跑通
 - [ ] `docs/huawei/codearts-log.md` 填好真实对话记录
 - [ ] 云上部署截图（若已开通实例）：CCE 工作负载、RDS 实例、Redis 实例各一张
