@@ -75,6 +75,13 @@ FlowOS 换了个思路：**把你做过一次的成功交付，沉淀成一个 S
 
 > 截图取自 v0.4.1 桌面版真实运行界面（1920×1080，深色 Obsidian 主题），未做视觉修饰。
 
+### 🎬 演示视频
+
+<a href="docs/assets/demo/flowos-demo.mp4"><img src="docs/assets/demo/flowos-demo-poster.jpg" alt="FlowOS 实机演示" width="80%"></a>
+
+> 5 分 28 秒实机录屏：从一句话发起任务、执行中人工审批，到成果沉淀进成果库的完整链路。点击封面或直接打开 [`docs/assets/demo/flowos-demo.mp4`](docs/assets/demo/flowos-demo.mp4)，GitHub 页面内即可在线播放。
+
+
 ---
 
 ## 🏆 参赛信息
@@ -269,7 +276,7 @@ FlowOS/
 | 使用文档 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) | ✅ |
 | 开源许可证说明 | [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md) | ✅ |
 | Demo 截图 | `docs/assets/screens/`（4 张真实界面） | ✅ |
-| 演示视频 | 录制脚本见 [docs/COMPETITION.md](docs/COMPETITION.md) | ⏳ 待录制 |
+| 演示视频 | [docs/assets/demo/flowos-demo.mp4](docs/assets/demo/flowos-demo.mp4)（5 分 28 秒实机录屏，封面 [poster](docs/assets/demo/flowos-demo-poster.jpg)） | ✅ |
 | 作品信息收集表 / PPT | 文案素材见 [docs/COMPETITION.md](docs/COMPETITION.md) | ⏳ 待排版 |
 
 ---
