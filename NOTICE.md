@@ -13,7 +13,7 @@ FlowOS 不是一个「全部代码都在这里」的仓库。这份文件把边�
 - `scripts/` —— 技能包校验与华为云配置自检
 - `community/` —— 社区协作模板
 - `.github/` —— issue / PR 模板与 CI 配置
-- `download/` —— 桌面版可执行文件（见第 3 节，许可另有约定）
+- `download/` —— 可执行文件的 SHA256 校验值（文件本体在 Releases，见第 3 节）
 
 ## 2. 本仓库不包含什么
 
@@ -25,11 +25,11 @@ FlowOS 不是一个「全部代码都在这里」的仓库。这份文件把边�
 - 模型接入层的路由、重试、缓存与密钥加密实现
 - 前端核心渲染与交互实现（除公开的视觉规范外）
 
-这些部分仅以编译后的桌面应用形式分发：仓库 [`download/`](download/) 目录直取，或从 Releases 页面下载。
+这些部分仅以编译后的桌面应用形式分发，见 [Releases](../../releases) 页面的 Assets。
 
 ## 3. 分发的可执行文件
 
-`download/FlowOS-0.4.1-windows-x64.exe` 与 Releases 中的同名文件（内容一致，可核对 [SHA256SUMS.txt](download/SHA256SUMS.txt)）：
+`FlowOS-0.4.1-windows-x64.exe`（Releases → v0.4.1 → Assets，校验值见 [download/SHA256SUMS.txt](download/SHA256SUMS.txt)）：
 
 - 允许：个人与商业环境下的免费使用、内部评估、教学演示
 - 允许：原样再分发，须保留版权声明与本 NOTICE

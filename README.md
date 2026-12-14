@@ -126,8 +126,7 @@ FlowOS 换了个思路：**把你做过一次的成功交付，沉淀成一个 S
 
 ### 方式一：直接运行（推荐，免安装）
 
-**① 下载** → [`FlowOS-0.4.1-windows-x64.exe`](download/FlowOS-0.4.1-windows-x64.exe)（46 MB）
-　打开页面后点右上角 **Download raw file** 图标；也可以从 [Releases](../../releases/latest) 下载，两处内容一致。
+**① 下载** → [Releases · v0.4.1](../../releases/latest) → 在 **Assets** 里点 `FlowOS-0.4.1-windows-x64.exe`（47.7 MB）
 
 **② 双击** 运行。存放路径不要含中文、空格，也不要放在 OneDrive 同步目录。
 
@@ -217,7 +216,7 @@ kubectl apply -f cce-deployment.yaml
 | 技能 / 工作流规范（`docs/SKILL_SPEC.md`） | ✅ | MIT |
 | 华为云部署清单与初始化脚本（`deploy/huawei/`） | ✅ | MIT |
 | 架构说明、设计系统、使用文档、参赛材料 | ✅ | MIT |
-| 桌面版可执行文件（`download/`） | ✅ | 免费使用，不含源码 |
+| 桌面版可执行文件（Releases 附件） | ✅ | 免费使用，不含源码 |
 | **核心执行引擎、规划器、提示编排、数据模型** | ❌ | 闭源，保留所有权利 |
 
 为什么这么切：规范和方法论值得被复制，引擎和调优是产品。
@@ -240,7 +239,7 @@ FlowOS/
 ├── examples/
 │   ├── my-first-skill/        # 从零写一个技能包
 │   └── workflow-samples/      # 工作流 JSON 样例
-├── download/                  # Windows 免安装可执行文件 + 校验值
+├── download/                  # 校验值（可执行文件在 Releases 附件）
 ├── deploy/huawei/             # 华为云部署：RDS 初始化、Redis、CCE、SWR
 ├── docs/
 │   ├── COMPETITION.md         # 参赛作品说明（评审必读）

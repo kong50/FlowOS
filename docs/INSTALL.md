@@ -16,7 +16,7 @@ macOS 与 Linux 构建在 [ROADMAP](../ROADMAP.md) 中，当前未提供。
 
 ### 安装步骤
 
-1. 从本仓库 `download/` 目录直接取 `FlowOS-0.4.1-windows-x64.exe`，或到 [Releases](../../releases) 下载最新版本
+1. 到 [Releases](../../releases/latest) 的 **Assets** 里下载 `FlowOS-0.4.1-windows-x64.exe`
 2. 解压到**不含中文、不含空格、不在 OneDrive 同步目录**的路径，例如 `D:\Apps\FlowOS\`
 3. 双击 `FlowOS.exe`
 4. 首次启动需要 2–5 秒（解压运行时 + 初始化数据库），不要连点

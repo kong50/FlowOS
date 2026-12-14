@@ -32,7 +32,7 @@ git push -u origin main
 | 14 个技能包（`SKILL.md`） | 仓库 `skills/` | 这是别人愿意 star 的唯一理由，必须在显眼位置 |
 | 规范、架构、安装、参赛材料 | 仓库 `docs/` | 全部 Markdown，GitHub 直接渲染 |
 | 华为云部署清单 | 仓库 `deploy/huawei/` | 可运行的 YAML / SQL / Dockerfile，不是占位 |
-| 桌面版 exe | 仓库 `download/` **和** Release 附件 | 两处都放：仓库里方便直接下载，Release 里攒下载量 |
+| 桌面版 exe | **Release 附件**（唯一的正式位置） | 46 MB 走 git 会让 clone 变慢；Release 有下载量统计，是「有人在用」的证据 |
 | 产品截图 | 仓库 `docs/assets/screens/` | PNG 原图进 PPT，WebP 进 README |
 | 社交预览图 | 上传到 Settings → Social preview | 文件放 `docs/assets/social-preview.png` |
 | 演示视频 | Release 附件或 B 站/华为云空间外链 | 别塞进 Git，几十兆的视频会把 clone 拖死 |
@@ -94,7 +94,7 @@ find . -name "*.db" -o -name "*.sqlite" | grep -v node_modules
 git ls-files | while read f; do [ -f "$f" ] && echo "$(du -k "$f" | cut -f1) $f"; done | sort -rn | head -5
 ```
 
-第 5 条正常情况下只会看到 `download/` 里那个 47 MB 的 exe（有意入库）和几张截图。如果冒出别的东西，先查清楚再推。
+第 5 条正常情况下只会看到几张截图（最大的约 1 MB）。exe 不进 git，走 Release 附件。如果冒出别的大家伙，先查清楚再推。
 
 **一旦 push，历史里就洗不掉了**——GitHub 的缓存、fork、爬虫都会留着。删文件不等于删历史，要删得用 `git filter-repo` 重写全部分支，代价很大。
 
@@ -140,7 +140,7 @@ git push -u origin main
 
 推完刷新页面，README 应该自动渲染出来。**如果 banner 图裂了，检查 `docs/assets/banner.svg` 是否真的提交了**（`.gitignore` 里的 `*.svg` 例外规则要生效）。
 
-推成功后立刻确认三件事：仓库首页有图、`skills/` 目录能点进去、`download/` 里的 exe 显示 47.7 MB。
+推成功后立刻确认三件事：仓库首页 banner 有图、`skills/` 目录能点进去、Releases 里的 exe 是 47.7 MB。
 
 ---
 
@@ -280,7 +280,6 @@ Settings → Branches → Add branch protection rule：
 
    ### 下载
    - `FlowOS-0.4.1-windows-x64.exe`（47.7 MB，下方 Assets 直接下载）
-   - 也可以直接从仓库 `download/` 目录取，内容相同
 
    ### 校验
    SHA256: d157e98aa886d2f54e0b9de137bbc9295cc859245dfe04a81bf8ad54c9af11e6
@@ -293,7 +292,7 @@ Settings → Branches → Add branch protection rule：
 
 5. **附件**：把 `download/FlowOS-0.4.1-windows-x64.exe` 拖进去（单个附件上限 2 GB，够用）
 
-   > 仓库 `download/` 里已经有一份了，Release 再挂一份不是重复劳动：仓库里的那份额外贡献 clone 体积，Release 附件才是真正被下载的那个，GitHub 会统计下载量——这是评审能看到的「有人真的在用」信号。
+   > 46 MB 的二进制不要塞进 git 历史：clone 会变慢，而且 GitHub 单文件 100 MB 是硬限制。Release 附件支持 2 GB，还带下载计数——评审能直接看到「有人真的在用」。
 
 6. 勾选 **Set as the latest release**
 7. Publish release

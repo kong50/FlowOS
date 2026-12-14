@@ -48,7 +48,7 @@ This is an **open ecosystem repo**, not a fully open-source application. The bou
 
 ### Desktop build (Windows x64)
 
-1. Grab `download/FlowOS-0.4.1-windows-x64.exe` from this repo, or get the latest from [Releases](../../releases)
+1. Open [Releases · v0.4.1](../../releases/latest) and download `FlowOS-0.4.1-windows-x64.exe` from **Assets**
 2. Extract to a path **without Chinese characters, spaces, or OneDrive sync**
 3. Run `FlowOS.exe`, wait 2–5 seconds
 
