@@ -1,0 +1,61 @@
+name: New skill pack / 技能包提案
+description: 交一个技能包，或提议一个该有的技能
+title: "[skill] "
+labels: ["skill", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        技能包是纯 Markdown，不需要会写代码。先看 [SKILL_SPEC](../blob/main/docs/SKILL_SPEC.md)
+        和 [examples/my-first-skill](../tree/main/examples/my-first-skill)。
+
+  - type: input
+    id: skill-name
+    attributes:
+      label: 技能包名称
+      placeholder: "Weekly Review Digest"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 它解决什么重复劳动
+      description: 你现在怎么凑合做的？卡在哪一步？
+      placeholder: |
+        每周日要花 40 分钟翻聊天记录和提交记录写周报，
+        每次都从空白页开始，写完还总觉得像流水账。
+    validations:
+      required: true
+
+  - type: textarea
+    id: io
+    attributes:
+      label: 输入 → 输出
+      placeholder: |
+        输入：本周的日记 / 提交记录 / 会议纪要
+        输出：含「已交付 / 卡点 / 决策 / 下周重点」的 Markdown 周复盘
+    validations:
+      required: true
+
+  - type: textarea
+    id: gates
+    attributes:
+      label: 质量红线
+      description: 什么情况必须停下来问人？什么话绝对不能说？
+      placeholder: |
+        - 不得虚构本周没发生的产出
+        - 不得把「开了会」写成「推进了项目」
+    validations:
+      required: true
+
+  - type: dropdown
+    id: intent
+    attributes:
+      label: 你是想
+      options:
+        - 直接提 PR（我已经写好了）
+        - 先讨论，再写
+        - 只是提需求，希望有人写
+    validations:
+      required: true

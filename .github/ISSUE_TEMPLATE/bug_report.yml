@@ -1,0 +1,71 @@
+name: Bug report
+description: 桌面版打不开、跑崩了、结果不对
+title: "[bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先说清楚：只写「打不开」的 issue，会被要求补信息，然后就没人回了。
+        填完下面四项，处理速度能快一倍。
+
+  - type: input
+    id: version
+    attributes:
+      label: FlowOS 版本
+      description: exe 文件名里的版本号，或设置页底部显示的版本
+      placeholder: "0.4.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 系统
+      options:
+        - Windows 11
+        - Windows 10 22H2
+        - Windows 10 1809–21H2
+        - 其他（请在补充说明里写）
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从双击 exe 开始，一步一步写。第几步出现了什么
+      placeholder: |
+        1. 解压到 D:\Apps\FlowOS
+        2. 双击 FlowOS.exe
+        3. 窗口出现后 2 秒自动关闭
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望 vs 实际
+      placeholder: |
+        期望：进入欢迎页
+        实际：闪退，没有窗口
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: |
+        `%APPDATA%\FlowOS\logs\` 下最新一个文件的内容。
+        **贴之前先删掉自己的 API 密钥、文件路径里的用户名、内部文档内容。**
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 自查
+      options:
+        - label: 已确认路径不含中文、空格、不在 OneDrive 同步目录
+        - label: 已尝试换目录并重启
+        - label: 已查看 docs/INSTALL.md 的「常见启动失败」

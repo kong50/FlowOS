@@ -1,0 +1,75 @@
+{
+  "skill_id": "weekly-review-digest",
+  "name": "Weekly Review Digest",
+  "description": "把一周的零散记录整理成一份可归档的周复盘。",
+  "category": "knowledge",
+  "version": "1.0.0",
+  "status": "published",
+  "workflow": {
+    "nodes": [
+      {
+        "id": "n1",
+        "type": "input",
+        "label": "本周原始记录",
+        "description": "日记 / 提交记录 / 会议纪要，可多份",
+        "position": { "x": 80, "y": 200 }
+      },
+      {
+        "id": "n2",
+        "type": "ai",
+        "label": "归类与提取产出",
+        "description": "切成已交付 / 进行中 / 被阻塞 / 纯消耗四类，产出写成「做了什么 → 变化」",
+        "position": { "x": 340, "y": 200 },
+        "config": { "prompt_ref": "steps.1-2", "temperature": 0.2 }
+      },
+      {
+        "id": "n3",
+        "type": "condition",
+        "label": "本周有实质产出？",
+        "description": "无产出时走 false，输出「本周无交付」，不硬凑",
+        "position": { "x": 600, "y": 200 },
+        "config": { "expression": "n2.output contains \"已交付\"" }
+      },
+      {
+        "id": "n4",
+        "type": "ai",
+        "label": "提炼卡点与决策",
+        "description": "区分外部依赖与自身拖延，决策标注可回滚性",
+        "position": { "x": 860, "y": 120 },
+        "config": { "prompt_ref": "steps.3-4" }
+      },
+      {
+        "id": "n5",
+        "type": "ai",
+        "label": "生成下周重点",
+        "description": "最多 3 项，每项给出 30 分钟内可开始的第一步",
+        "position": { "x": 860, "y": 280 },
+        "config": { "prompt_ref": "steps.5-6" }
+      },
+      {
+        "id": "n6",
+        "type": "approval",
+        "label": "人工确认",
+        "description": "确认没有虚构产出、没有空话套话",
+        "position": { "x": 1120, "y": 200 }
+      },
+      {
+        "id": "n7",
+        "type": "output",
+        "label": "周复盘",
+        "description": "Markdown 成果物，可下载归档",
+        "position": { "x": 1380, "y": 200 }
+      }
+    ],
+    "edges": [
+      { "id": "e1", "source": "n1", "target": "n2" },
+      { "id": "e2", "source": "n2", "target": "n3" },
+      { "id": "e3", "source": "n3", "target": "n4", "label": "true" },
+      { "id": "e4", "source": "n3", "target": "n5", "label": "false" },
+      { "id": "e5", "source": "n4", "target": "n6" },
+      { "id": "e6", "source": "n5", "target": "n6" },
+      { "id": "e7", "source": "n6", "target": "n7" }
+    ],
+    "settings": { "max_steps": 30 }
+  }
+}

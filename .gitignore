@@ -1,0 +1,49 @@
+# --- 系统与编辑器 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- 构建产物 ---
+dist/
+build/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- 运行时数据（绝不提交） ---
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+assets/uploads/
+%APPDATA%/
+
+# --- 密钥与本地配置 ---
+.env
+.env.*
+!.env.example
+!.env.huawei.example
+*.pem
+*.key
+secrets.json
+*.pfx
+
+# --- 打包产物 ---
+*.exe
+*.zip
+*.7z
+!download/FlowOS-*.exe
+!docs/assets/*.svg
+
+# --- 临时文件 ---
+*.tmp
+*.bak
+.cache/
+.pytest_cache/

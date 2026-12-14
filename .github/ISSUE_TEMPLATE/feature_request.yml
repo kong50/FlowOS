@@ -1,0 +1,43 @@
+name: Feature request
+description: 想要一个现在没有的能力
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你的场景
+      description: 你在做什么事，卡在哪一步
+      placeholder: |
+        我想在 CI 里跑技能包，但现在只能开 GUI 点按钮。
+    validations:
+      required: true
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: 现在怎么凑合
+      placeholder: "手动跑一遍，截图贴到 PR 里。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望它长什么样
+      description: 有 API / 命令行的想法更好
+      placeholder: |
+        flowos run skills/xxx --input ./data --out ./out
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 你希望它属于
+      options:
+        - 技能包能解决（不改引擎）
+        - 需要引擎改动
+        - 不确定
+    validations:
+      required: true

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="FlowOS — personal AI workflow operating system">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#131a22"/>
+      <stop offset="1" stop-color="#1b2430"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0f3f6"/>
+      <stop offset="1" stop-color="#b9c6d4"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)"/>
+  <ellipse cx="1030" cy="120" rx="330" ry="230" fill="url(#glow)"/>
+
+  <!-- flow graph motif -->
+  <g fill="none" stroke="url(#edge)" stroke-width="1.6">
+    <path d="M868 168 C 912 168, 918 108, 962 108"/>
+    <path d="M868 168 C 912 168, 918 228, 962 228"/>
+    <path d="M1012 108 C 1052 108, 1060 168, 1100 168"/>
+    <path d="M1012 228 C 1052 228, 1060 168, 1100 168"/>
+    <path d="M1100 168 L 1168 168"/>
+  </g>
+  <g fill="#0f1620" stroke="#7dd3fc" stroke-width="1.8">
+    <circle cx="848" cy="168" r="20"/>
+    <circle cx="982" cy="108" r="16"/>
+    <circle cx="982" cy="228" r="16"/>
+    <circle cx="1120" cy="168" r="16"/>
+  </g>
+  <g fill="#7dd3fc" opacity="0.9">
+    <circle cx="848" cy="168" r="5"/>
+    <circle cx="982" cy="108" r="4"/>
+    <circle cx="982" cy="228" r="4"/>
+    <circle cx="1120" cy="168" r="4"/>
+  </g>
+  <g fill="#a78bfa" opacity="0.85">
+    <rect x="1188" y="158" width="20" height="20" rx="5"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="80" y="106" font-size="17" letter-spacing="6" fill="#7dd3fc" font-weight="600">PERSONAL AI WORKFLOW OS</text>
+    <text x="76" y="196" font-size="84" font-weight="800" fill="url(#ink)" letter-spacing="-2">FlowOS</text>
+    <text x="80" y="248" font-size="25" fill="#c3d0dd">把「我怎么干的」变成「它能替我干的」</text>
+    <text x="80" y="284" font-size="15" fill="#7f8d9d">skill packs · versioned workflows · human-in-the-loop · local-first</text>
+  </g>
+  <rect x="0" y="337" width="1280" height="3" fill="url(#edge)" opacity="0.5"/>
+</svg>

@@ -1,0 +1,137 @@
+# FlowOS API — 华为云 CCE 部署清单
+#
+#   kubectl create namespace flowos
+#   kubectl -n flowos create secret generic flowos-secret \
+#     --from-literal=rds-url='mysql+pymysql://...' \
+#     --from-literal=redis-url='redis://...' \
+#     --from-literal=model-api-key='...'
+#   kubectl apply -f cce-deployment.yaml
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: flowos-config
+  namespace: flowos
+data:
+  PORT: "8000"
+  FLOWOS_HEADLESS: "1"
+  FLOWOS_DATA_DIR: "/data"
+  FLOWOS_MODEL_BASE_URL: "https://api.openai.com/v1"
+  FLOWOS_MODEL_NAME: "gpt-4o-mini"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flowos-api
+  namespace: flowos
+  labels:
+    app: flowos-api
+spec:
+  replicas: 3
+  revisionHistoryLimit: 3
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  selector:
+    matchLabels:
+      app: flowos-api
+  template:
+    metadata:
+      labels:
+        app: flowos-api
+    spec:
+      containers:
+        - name: api
+          image: swr.cn-north-4.myhuaweicloud.com/flowos/flowos-api:0.4.1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+              name: http
+          envFrom:
+            - configMapRef:
+                name: flowos-config
+          env:
+            - name: FLOWOS_DB_URL
+              valueFrom:
+                secretKeyRef:
+                  name: flowos-secret
+                  key: rds-url
+            - name: FLOWOS_REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: flowos-secret
+                  key: redis-url
+            - name: FLOWOS_MODEL_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: flowos-secret
+                  key: model-api-key
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "250m"
+            limits:
+              memory: "1Gi"
+              cpu: "1000m"
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: http
+            initialDelaySeconds: 30
+            periodSeconds: 20
+            failureThreshold: 3
+          volumeMounts:
+            - name: data
+              mountPath: /data
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 10001
+            allowPrivilegeEscalation: false
+      volumes:
+        - name: data
+          emptyDir: {}          # 成果物落 OBS；此处只放临时文件
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: flowos-api
+  namespace: flowos
+spec:
+  type: LoadBalancer
+  selector:
+    app: flowos-api
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 8000
+---
+# 可选：按 CPU 自动扩缩容（需集群已安装 metrics-server）
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: flowos-api
+  namespace: flowos
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: flowos-api
+  minReplicas: 2
+  maxReplicas: 8
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70

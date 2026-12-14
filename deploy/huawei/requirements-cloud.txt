@@ -1,0 +1,26 @@
+# FlowOS API 云端运行依赖（华为云 CCE / ECS）
+# 与本地桌面版依赖基本一致，差异：数据库改为 RDS for MySQL，缓存改为 DCS for Redis。
+
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+pyyaml==6.0.1
+
+# RDS for MySQL
+pymysql==1.1.0
+cryptography==42.0.5
+sqlalchemy==2.0.25
+
+# DCS for Redis
+redis==5.0.1
+
+# 文档解析与 OCR（可选，镜像体积换能力）
+pypdf==4.0.1
+python-docx==1.1.0
+openpyxl==3.1.2
+python-pptx==0.6.23
+
+# 运行观测
+psutil==5.9.8
+httpx==0.26.0
