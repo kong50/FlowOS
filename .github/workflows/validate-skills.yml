@@ -3,13 +3,7 @@ name: Validate skills
 on:
   push:
     branches: [main]
-    paths:
-      - "skills/**"
-      - "scripts/validate_skills.py"
   pull_request:
-    paths:
-      - "skills/**"
-      - "scripts/validate_skills.py"
   workflow_dispatch:
 
 permissions:
@@ -17,6 +11,7 @@ permissions:
 
 jobs:
   validate:
+    name: validate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,28 +24,14 @@ jobs:
         run: python scripts/validate_skills.py
 
   links:
+    name: links
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check local markdown links
-        run: |
-          python - <<'PY'
-          import re, sys
-          from pathlib import Path
 
-          bad = []
-          for md in Path(".").rglob("*.md"):
-              if ".git" in md.parts:
-                  continue
-              text = md.read_text(encoding="utf-8", errors="ignore")
-              text = re.sub(r"```.*?```", "", text, flags=re.S)   # fenced blocks
-              text = re.sub(r"`[^`]*`", "", text)                  # inline code
-              for target in re.findall(r"\[[^\]]*\]\((?!https?://|#|mailto:)([^)]+)\)", text):
-                  target = target.split("#")[0].strip()
-                  if not target or target.startswith(".."):
-                      continue  # links that leave the repo (releases, discussions) are checked by hand
-                  if not (md.parent / target).exists():
-                      bad.append(f"{md}: {target}")
-          print("\n".join(bad) if bad else "all local links ok")
-          sys.exit(1 if bad else 0)
-          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check local markdown links
+        run: python scripts/check_links.py
